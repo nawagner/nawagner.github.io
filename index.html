@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nicholas Wagner — AI, Government &amp; Science</title>
+  <meta name="description" content="Nicholas Wagner: technical advisor and builder at the intersection of LLMs and government. Co-Founder of Learning Journey AI. Ph.D. materials scientist." />
+  <meta property="og:title" content="Nicholas Wagner" />
+  <meta property="og:description" content="Technical advisor and builder at the intersection of LLMs and government." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nawagner.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+
+  <!-- ── Header ── -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">N<span>W</span></a>
+      <nav class="nav">
+        <a href="./" data-nav aria-current="page">Home</a>
+        <a href="projects.html" data-nav>Projects</a>
+        <a href="talks.html" data-nav>Talks</a>
+        <a href="contact.html" data-nav>Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle js-theme-toggle" aria-label="Toggle dark/light mode">
+          <span class="js-theme-icon">☾</span>
+        </button>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Mobile overlay + drawer ── -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="./" data-nav>
+      <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+      Home
+    </a>
+    <a href="projects.html" data-nav>
+      <svg viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2z"/></svg>
+      Projects
+    </a>
+    <a href="talks.html" data-nav>
+      <svg viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+      Talks
+    </a>
+    <a href="contact.html" data-nav>
+      <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      Contact
+    </a>
+    <div class="mobile-nav-footer">
+      <button class="mobile-theme-btn js-theme-toggle" aria-label="Toggle theme">
+        <span class="js-theme-icon">☾</span>
+        <span class="js-theme-label">Dark mode</span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ── Hero ── -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner container">
+        <div class="hero-text">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-tag">AI</span>
+            <span class="eyebrow-sep">×</span>
+            <span class="eyebrow-tag">Government</span>
+            <span class="eyebrow-sep">×</span>
+            <span class="eyebrow-tag">Science</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-name">
+            <span class="name-first">Nicholas</span>
+            <span class="name-last">Wagner.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Builder<span>·</span>Advisor<span>·</span>Scientist
+          </p>
+
+          <p class="hero-lede">
+            Technical advisor and builder at the intersection of LLMs and government.
+            Co-Founder &amp; CEO of Learning Journey AI. Former AAAS Science Fellow at NSF,
+            defense analyst at IDA, and Ph.D. materials scientist.
+          </p>
+
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn--primary">Get in touch</a>
+            <a href="assets/resume.pdf" class="btn btn--ghost" target="_blank" rel="noopener">View résumé</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/nawagner" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55v-2.1c-3.2.7-3.88-1.38-3.88-1.38-.53-1.35-1.29-1.71-1.29-1.71-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.71 1.25 3.37.96.1-.77.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.46.11-3.04 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.83 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.58.23 2.75.11 3.04.75.81 1.2 1.84 1.2 3.1 0 4.43-2.69 5.4-5.25 5.68.41.35.78 1.04.78 2.11v3.12c0 .3.2.66.8.55A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/wagnernicholas" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5zM3.5 9h3v12h-3zM9 9h2.9v1.65h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V21h-3v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21H9z"/></svg>
+            </a>
+            <a href="mailto:nicholas.adam.wagner@gmail.com" class="social-link" aria-label="Email">
+              <svg viewBox="0 0 24 24"><path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v11A2.5 2.5 0 0 1 19.5 20h-15A2.5 2.5 0 0 1 2 17.5v-11Zm2.3-.5 7.2 5.4L18.7 6H4.3Zm15.2 2.1-6.78 5.08a2 2 0 0 1-2.44 0L3.5 8.1V17.5c0 .55.45 1 1 1h15c.55 0 1-.45 1-1V8.1Z"/></svg>
+            </a>
+            <a href="https://scholar.google.com/citations?user=ITseh5wAAAAJ&hl=en" class="social-link" aria-label="Google Scholar" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 3 2 9l10 6 10-6-10-6Zm0 8.2L6.47 8.1 12 5l5.53 3.1L12 11.2Z"/><path d="M4 14v3c0 2.2 3.58 4 8 4s8-1.8 8-4v-3l-8 4-8-4Z"/></svg>
+            </a>
+            <a href="https://x.com/monsieurwagner" class="social-link" aria-label="X / Twitter" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M17.5 3H21l-7.5 8.6L21.5 21H16l-5-6.1L5 21H2l7.9-9L2.5 3H8l4.6 5.6L17.5 3Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-frame">
+            <div class="hero-frame-shadow" aria-hidden="true"></div>
+            <img
+              class="hero-photo"
+              src="assets/img/nicholas-wagner-headshot.jpeg"
+              alt="Portrait of Nicholas Wagner"
+              width="320"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Stats bar ── -->
+    <div class="stats-bar" aria-label="Key stats">
+      <div class="container stats-inner">
+        <div class="stat-item">
+          <div class="stat-number">100<span style="font-size:.6em;opacity:.7">+</span></div>
+          <div class="stat-label">Clients advised</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">9K<span style="font-size:.6em;opacity:.7">+</span></div>
+          <div class="stat-label">Workshop learners</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">800<span style="font-size:.6em;opacity:.7">+</span></div>
+          <div class="stat-label">Research citations</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">10</div>
+          <div class="stat-label">Years AI in gov't</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Career Timeline ── -->
+    <section class="section" id="career" aria-labelledby="career-heading">
+      <div class="container">
+        <div class="section-label">
+          <span class="section-num">01</span>
+        </div>
+        <div class="section-header">
+          <h2 class="section-title" id="career-heading">Career journey</h2>
+          <a class="section-link" href="assets/resume.pdf" target="_blank" rel="noopener">Full résumé →</a>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-group">
+            <div class="tg-header">
+              <span class="tg-label">Builder</span>
+              <div class="tg-line"></div>
+            </div>
+            <div class="timeline-entry">
+              <div class="tl-date">May 2025<br>– Present</div>
+              <div class="tl-body">
+                <div class="tl-role">Co-Founder &amp; CEO</div>
+                <div class="tl-org">Learning Journey AI</div>
+                <p class="tl-desc">Trusted AI advisor to 100+ professionals across government, nonprofits, and private-sector teams. Architected the Learning Journey AI platform end-to-end on the Cloudflare stack. Organizes the DC AI Dinner Series (30+ engineers, researchers, and policy leaders monthly).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-group">
+            <div class="tg-header">
+              <span class="tg-label">Policy Strategist</span>
+              <div class="tg-line"></div>
+            </div>
+            <div class="timeline-entry">
+              <div class="tl-date">Sep 2024<br>– May 2025</div>
+              <div class="tl-body">
+                <div class="tl-role">AAAS Science &amp; Technology Policy Fellow</div>
+                <div class="tl-org">National Science Foundation</div>
+                <p class="tl-desc">Led program evaluation strategy for NSF's $540M AI Institutes portfolio. Prototyped a decision-support dashboard in Python and Streamlit. Co-chaired the AAAS STPF AI &amp; National Security Affinity Groups.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-group">
+            <div class="tg-header">
+              <span class="tg-label">Defense Analyst</span>
+              <div class="tg-line"></div>
+            </div>
+            <div class="timeline-entry">
+              <div class="tl-date">Sep 2019<br>– Aug 2024</div>
+              <div class="tl-body">
+                <div class="tl-role">Research Staff Member</div>
+                <div class="tl-org">Institute for Defense Analyses (IDA)</div>
+                <p class="tl-desc">Authored AI test and evaluation white papers for the DoD Chief Digital and AI Office. Identified billions in potential losses through an independent cost-benefit analysis. Founded the company's generative AI newsletter, reaching 500+ readers. Co-recipient, 2020 Award for Extraordinary Achievement.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-group">
+            <div class="tg-header">
+              <span class="tg-label">Scientist</span>
+              <div class="tg-line"></div>
+            </div>
+            <div class="timeline-entry">
+              <div class="tl-date">2014 – 2019</div>
+              <div class="tl-body">
+                <div class="tl-role">Ph.D., Materials Science &amp; Engineering</div>
+                <div class="tl-org">Northwestern University</div>
+                <p class="tl-desc">Applied machine learning to materials discovery — research cited 800+ times. Internships at Google Accelerated Science and Los Alamos National Laboratory.</p>
+              </div>
+            </div>
+            <div class="timeline-entry">
+              <div class="tl-date">2010 – 2014</div>
+              <div class="tl-body">
+                <div class="tl-role">B.S., Materials Science &amp; Engineering</div>
+                <div class="tl-org">Arizona State University</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="timeline-cta">
+          <a href="assets/resume.pdf" class="btn btn--ghost" target="_blank" rel="noopener">View full résumé →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Featured Projects ── -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-label">
+          <span class="section-num">02</span>
+        </div>
+        <div class="section-header">
+          <h2 class="section-title" id="projects-heading">Featured projects</h2>
+          <a class="section-link" href="projects.html">See all →</a>
+        </div>
+        <div id="featuredProjects" class="card-grid card-grid--featured"></div>
+      </div>
+    </section>
+
+    <!-- ── Featured Talks ── -->
+    <section class="section" id="talks" aria-labelledby="talks-heading">
+      <div class="container">
+        <div class="section-label">
+          <span class="section-num">03</span>
+        </div>
+        <div class="section-header">
+          <h2 class="section-title" id="talks-heading">Recent talks</h2>
+          <a class="section-link" href="talks.html">See all →</a>
+        </div>
+        <div id="featuredTalks" class="card-grid card-grid--featured"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">Nicholas <span>Wagner</span></span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="projects.html">Projects</a>
+        <a href="talks.html">Talks</a>
+        <a href="contact.html">Contact</a>
+        <a href="assets/resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </nav>
+    </div>
+    <div class="container footer-credit">
+      <span>© <span id="year"></span> Nicholas Wagner · Made with <a href="https://claude.ai/code" target="_blank" rel="noopener">Claude Code</a></span>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nicholas Wagner",
+    "url": "https://nawagner.github.io/",
+    "sameAs": [
+      "https://github.com/nawagner",
+      "https://www.linkedin.com/in/wagnernicholas",
+      "https://scholar.google.com/citations?user=ITseh5wAAAAJ&hl=en"
+    ],
+    "jobTitle": "Co-Founder and CEO",
+    "worksFor": { "@type": "Organization", "name": "Learning Journey AI" },
+    "email": "nicholas.adam.wagner@gmail.com"
+  }
+  </script>
+
+</body>
+</html>

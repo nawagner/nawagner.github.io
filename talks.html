@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Talks — Nicholas Wagner</title>
+  <meta name="description" content="Talks, workshops, and presentations by Nicholas Wagner on AI, government, data analysis, and responsible technology." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/talks.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">N<span>W</span></a>
+      <nav class="nav">
+        <a href="./" data-nav>Home</a>
+        <a href="projects.html" data-nav>Projects</a>
+        <a href="talks.html" data-nav aria-current="page">Talks</a>
+        <a href="contact.html" data-nav>Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle js-theme-toggle" aria-label="Toggle dark/light mode">
+          <span class="js-theme-icon">☾</span>
+        </button>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="./" data-nav>
+      <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+      Home
+    </a>
+    <a href="projects.html" data-nav>
+      <svg viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2z"/></svg>
+      Projects
+    </a>
+    <a href="talks.html" data-nav aria-current="page">
+      <svg viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+      Talks
+    </a>
+    <a href="contact.html" data-nav>
+      <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      Contact
+    </a>
+    <div class="mobile-nav-footer">
+      <button class="mobile-theme-btn js-theme-toggle" aria-label="Toggle theme">
+        <span class="js-theme-icon">☾</span>
+        <span class="js-theme-label">Dark mode</span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <p class="page-hero-eyebrow">Speaking</p>
+        <h1>Talks &amp; Workshops</h1>
+        <p>Presentations, workshops, and guest panels on AI, government technology, data analysis, and responsible AI.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="toolbar">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24"><path d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+          <input
+            type="search"
+            id="talkSearch"
+            class="search-input"
+            placeholder="Search talks…"
+            aria-label="Search talks"
+          />
+        </div>
+        <div class="tag-filters" id="talkTagFilters" role="group" aria-label="Filter by tag"></div>
+      </div>
+      <p class="results-count" id="talkCount" aria-live="polite"></p>
+      <div id="talksGrid" class="card-grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">Nicholas <span>Wagner</span></span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="projects.html">Projects</a>
+        <a href="talks.html">Talks</a>
+        <a href="contact.html">Contact</a>
+        <a href="assets/resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </nav>
+    </div>
+    <div class="container footer-credit">
+      <span>© <span id="year"></span> Nicholas Wagner · Made with <a href="https://claude.ai/code" target="_blank" rel="noopener">Claude Code</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

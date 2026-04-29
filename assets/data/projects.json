@@ -1,0 +1,120 @@
+[
+  {
+    "title": "Learning Journey AI",
+    "description": "AI literacy platform and coaching business delivering workshops, hands-on training, and project-based education modules for government, nonprofit, and private-sector professionals.",
+    "tech": ["AI/ML", "Cloudflare", "Workers", "Stripe"],
+    "tags": ["ai", "education", "startup"],
+    "repoUrl": "",
+    "liveUrl": "https://www.learningjourneyai.com/",
+    "image": "assets/img/learning-journey-ai-logo.png",
+    "highlighted": true
+  },
+  {
+    "title": "Congress.gov MCP Server",
+    "description": "Open-source Model Context Protocol server exposing the full Congress.gov API — 85 tools and 8 resources covering bills, members, committees, hearings, nominations, and treaties. Presented at Data Engineers DC.",
+    "tech": ["Python", "FastMCP", "MCP"],
+    "tags": ["ai", "government", "open-source"],
+    "repoUrl": "https://github.com/nawagner/congress-mcp",
+    "liveUrl": "",
+    "image": "assets/img/congress-mcp.png"
+  },
+  {
+    "title": "Fool 'Em Once",
+    "description": "Research study on AI text detector reliability. Detection rates collapsed from 97.4% to 10.5% after humanization; 89% of AI-generated essays evaded detection. A working example of eval design and error analysis.",
+    "tech": ["Python", "AI/ML", "Claude Code"],
+    "tags": ["ai", "research", "evals"],
+    "repoUrl": "https://github.com/nawagner/fool-em-once",
+    "liveUrl": "https://nawagner.github.io/fool-em-once/",
+    "image": "assets/img/fool-em-once.png"
+  },
+  {
+    "title": "Hill Jobs",
+    "description": "Job board aggregating 20+ legislative-branch feeds — Senate, House, Capitol Police, Library of Congress, and Architect of the Capitol. Filter by category, organization, party, state, and salary.",
+    "tech": ["Cloudflare Workers", "JavaScript", "HTML"],
+    "tags": ["government", "careers", "cloudflare"],
+    "repoUrl": "",
+    "liveUrl": "https://hill-jobs.org/",
+    "image": "assets/img/hill-jobs.png"
+  },
+  {
+    "title": "DC AI Guide",
+    "description": "Community portal connecting DC-area professionals with AI policy, governance, and civic-tech opportunities. Curated learning resources, event calendar, fellowship listings, and local meetup directory.",
+    "tech": ["Next.js", "React"],
+    "tags": ["ai", "policy", "community"],
+    "repoUrl": "",
+    "liveUrl": "https://dcai.guide/",
+    "image": "assets/img/dcai-guide.png"
+  },
+  {
+    "title": "Congress Committee Calendar",
+    "description": "Subscribable iCalendar feeds for U.S. Congress committee meetings, filtered by chamber and committee. Integrates with Apple Calendar, Google Calendar, and Outlook. Built with FastAPI and Claude Code.",
+    "tech": ["Python", "FastAPI", "Claude Code"],
+    "tags": ["government", "api", "ai"],
+    "repoUrl": "https://github.com/nawagner/congress-calendar",
+    "liveUrl": "https://congress-calendar-production.up.railway.app/",
+    "image": "assets/img/congress-calendar.png"
+  },
+  {
+    "title": "Speak Up",
+    "description": "AI-powered oral exam platform that dynamically generates questions from teacher rubrics, tracks student progress with real-time struggle detection, and supports multilingual exams. Prototyped at the Cursor Hackathon.",
+    "tech": ["Next.js", "FastAPI", "AI/ML", "Python"],
+    "tags": ["ai", "education", "hackathon"],
+    "repoUrl": "https://github.com/nawagner/speak-up",
+    "liveUrl": "https://speak-up-26i.pages.dev",
+    "image": "assets/img/speak-up.png"
+  },
+  {
+    "title": "Proposal Utility Suite",
+    "description": "Evaluation framework that scores government proposal concept outlines against rubrics, generates synthetic test data, and auto-tags submissions. Applicable to AI-driven procurement workflows.",
+    "tech": ["AI/ML", "Next.js", "TypeScript"],
+    "tags": ["ai", "government", "evals"],
+    "repoUrl": "",
+    "liveUrl": "https://proposal-utility-suite.vercel.app/",
+    "image": "assets/img/proposal_utility_suite.png"
+  },
+  {
+    "title": "BASIS (DFT Agent)",
+    "description": "Multi-agent autonomous research assistant for density-functional-theory simulations in materials science. I built the literature-search and reading agent using Python, LangGraph, and LLMs.",
+    "tech": ["Python", "LangGraph", "LLMs"],
+    "tags": ["ai", "research", "materials"],
+    "repoUrl": "https://github.com/abir0/dft-agent",
+    "liveUrl": "",
+    "image": "assets/img/basis.png"
+  },
+  {
+    "title": "LinkedIn Network Dashboard",
+    "description": "Interactive dashboard visualizing 1,100+ connections across industries, seniority levels, and organization types. Features searchable directory and detailed breakdowns of network growth over time.",
+    "tech": ["Preact", "TypeScript", "ECharts", "Tailwind CSS"],
+    "tags": ["data", "frontend", "visualization"],
+    "repoUrl": "https://github.com/nawagner/linkedin-dashboard",
+    "liveUrl": "https://linkedin-network-dashboard.pages.dev/",
+    "image": "assets/img/linkedin-network-dashboard.png"
+  },
+  {
+    "title": "Science RFIs",
+    "description": "Interactive resource tracking three federal RFIs on scientific funding and AI workforce development. Built for the Industrial Policy Salon with a companion NotebookLM for deeper research.",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "tags": ["policy", "government", "science"],
+    "repoUrl": "https://github.com/nawagner/science-rfis",
+    "liveUrl": "https://nawagner.github.io/science-rfis/",
+    "image": "assets/img/science-rfis.png"
+  },
+  {
+    "title": "AI Reading List for Policy People",
+    "description": "Curated collection of AI resources for policymakers and government professionals working at the intersection of artificial intelligence and public policy.",
+    "tech": ["Policy", "Curation"],
+    "tags": ["ai", "policy", "education"],
+    "repoUrl": "https://github.com/nawagner/AI-reading-list-for-policy-people",
+    "liveUrl": "",
+    "image": "assets/img/ai-reading-list.png"
+  },
+  {
+    "title": "Witness Witness",
+    "description": "Interactive tool for exploring Congressional hearing witness records. Built for the 2025 Congressional Hackathon with Nick Ashworth and OpenAI Codex.",
+    "tech": ["JavaScript", "HTML", "CSS"],
+    "tags": ["government", "data", "hackathon"],
+    "repoUrl": "https://github.com/nawagner/Congressional-Hackathon-2025/tree/main/witnessWitness",
+    "liveUrl": "https://nawagner.github.io/Congressional-Hackathon-2025/",
+    "image": "assets/img/witness-witness.png"
+  }
+]

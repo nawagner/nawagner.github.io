@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Leland Live Workshop Series",
+    "description": "Four live AI workshops through the Leland coaching marketplace reaching 9,000+ enrolled learners: AI Productivity Week Kickoff (4,465 enrolled), Customize AI Agent Skills for Your Role (3,754 enrolled), Analyzing Your LinkedIn Network with Claude Code (748 enrolled), and Introduction to Data Analysis with Claude Code.",
+    "topics": ["Claude Code", "AI Productivity", "Workshops"],
+    "tags": ["ai", "education", "workshops"],
+    "slidesUrl": "",
+    "liveUrl": "",
+    "image": "assets/img/learning-journey-ai-logo.png"
+  },
+  {
+    "title": "How I Built a Congress.gov MCP Server",
+    "description": "Talk at Data Engineers DC on building an open-source Model Context Protocol server that gives AI assistants comprehensive access to the Congress.gov API. Covered FastMCP, 85 tools across bills, hearings, votes, and CRS reports, and hosting on Prefect Horizon.",
+    "topics": ["MCP", "Python", "FastMCP", "Open Source"],
+    "tags": ["ai", "mcp", "python", "government"],
+    "slidesUrl": "https://docs.google.com/presentation/d/1ICBEQIQuTfAUezhQUBa0OllUoSj0iY65/edit?usp=sharing&ouid=102965764536844026250&rtpof=true&sd=true",
+    "liveUrl": "",
+    "image": "assets/img/congress-mcp-server-talk.png"
+  },
+  {
+    "title": "Claude Code for Data Analysis and Communication",
+    "description": "Webinar for Learning Journey AI on using Claude Code for data analysis. Covered installation, the explore-plan-execute-iterate workflow, analyzing NSF award data, producing statistics and Python visualizations, and creating deployable HTML dashboards.",
+    "topics": ["Claude Code", "Data Analysis", "Python"],
+    "tags": ["ai", "data-analysis", "python", "education"],
+    "slidesUrl": "https://docs.google.com/presentation/d/1zm7-rm7DVssgldGoyY0783XzESnEkTC5aK-82og2Oac/edit",
+    "liveUrl": "",
+    "image": "assets/img/claude-code-data-analysis.png"
+  },
+  {
+    "title": "Strategic Planning with AI Tools",
+    "description": "Led the first session in a three-part AI training series for American Spaces operators across ten countries in West Africa. Two-hour bilingual (EN/FR) hands-on workshop covering ChatGPT and NotebookLM for annual strategic planning, SWOT analysis, and budget justifications.",
+    "topics": ["AI Tools", "Strategic Planning", "International Development"],
+    "tags": ["ai", "training", "international", "government"],
+    "slidesUrl": "",
+    "liveUrl": "",
+    "image": "assets/img/strategic-planning-ai-west-africa.png"
+  },
+  {
+    "title": "Introduction to Vibe Coding",
+    "description": "Half-day workshop for Arlington Economic Development on building real software with AI coding agents. Covered context management, skills and MCPs, and production deployment for non-technical and technical attendees alike.",
+    "topics": ["Claude Code", "Vibe Coding", "Deployment"],
+    "tags": ["ai", "workshops", "education"],
+    "slidesUrl": "",
+    "liveUrl": "",
+    "image": "assets/img/learning-journey-ai-logo.png"
+  },
+  {
+    "title": "Responsible AI Product Management",
+    "description": "Guest panelist for UW Foster School of Business AI Product Management class alongside a Salesforce AI product lead. Discussed responsible AI in government and industry, governance approaches, and AI evaluation frameworks.",
+    "topics": ["AI Policy", "Product Management", "Governance"],
+    "tags": ["responsible-ai", "policy", "product-management"],
+    "slidesUrl": "",
+    "liveUrl": "",
+    "image": "assets/img/Gemini_Generated_Image_4c7idc4c7idc4c7i.png"
+  },
+  {
+    "title": "AI and Cybersecurity",
+    "description": "Presentation for Basha High School students exploring the intersection of artificial intelligence and cybersecurity — threats, opportunities, and how to get started with AI in the security field.",
+    "topics": ["AI/ML", "Cybersecurity", "Education"],
+    "tags": ["ai", "security", "education"],
+    "slidesUrl": "https://docs.google.com/presentation/d/1lBJJY_qKem-UjQC_uFH6Gj_vgobT4T8p7WzON87zrts/edit",
+    "liveUrl": "",
+    "image": "assets/img/cyber-ai-presentation.png"
+  }
+]

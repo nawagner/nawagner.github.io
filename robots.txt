@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nawagner.github.io/sitemap.xml
